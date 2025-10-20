@@ -1,0 +1,63 @@
+2025-10-20 09:55:40,774 - __main__ - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:55:40,774 - __main__ - INFO - Configuration par défaut chargée
+2025-10-20 09:58:11,850 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:58:11,850 - bottos_config - INFO - Configuration par défaut chargée
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:11,854 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:11,854 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Adresse IP invalide: 999.999.999.999
+2025-10-20 09:58:11,854 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Port invalide: 99999
+2025-10-20 09:58:11,855 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Délai invalide: -5
+2025-10-20 09:58:11,855 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:58:11,855 - bottos_config - INFO - Configuration par défaut chargée
+2025-10-20 09:58:11,855 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:11,855 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:11,855 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:11,855 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:46,832 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:58:46,832 - bottos_config - INFO - Configuration par défaut chargée
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:58:46,836 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Adresse IP invalide: 999.999.999.999
+2025-10-20 09:58:46,836 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Port invalide: 99999
+2025-10-20 09:58:46,836 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Délai invalide: -5
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:58:46,836 - bottos_config - INFO - Configuration par défaut chargée
+2025-10-20 09:58:46,836 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:46,836 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:46,837 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:46,837 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:58:46,841 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:58:46,841 - bottos_config - INFO - Configuration par défaut chargée
+2025-10-20 09:59:12,337 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:59:12,337 - bottos_config - INFO - Configuration par défaut chargée
+2025-10-20 09:59:12,340 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration validée: 192.168.1.100:8080
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration mise à jour avec succès
+2025-10-20 09:59:12,341 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Adresse IP invalide: 999.999.999.999
+2025-10-20 09:59:12,341 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Port invalide: 99999
+2025-10-20 09:59:12,341 - bottos_config - ERROR - Erreur lors de la mise à jour de la configuration: Délai invalide: -5
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:59:12,341 - bottos_config - INFO - Configuration par défaut chargée
+2025-10-20 09:59:12,341 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:59:12,342 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:59:12,342 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:59:12,342 - bottos_config_manager - INFO - Configuration chargée depuis bottos_config.json
+2025-10-20 09:59:12,342 - bottos_config - INFO - Configuration validée: 192.168.0.105:3000
+2025-10-20 09:59:12,342 - bottos_config - INFO - Configuration par défaut chargée

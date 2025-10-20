@@ -1,0 +1,50 @@
+{
+  "default_config": {
+    "target_host": "192.168.0.105",
+    "target_port": 3000,
+    "attack_type": "PINGFLOOD",
+    "burst_seconds": 0,
+    "attack_code": "HALT"
+  },
+  "presets": {
+    "http_flood": {
+      "target_host": "192.168.1.100",
+      "target_port": 80,
+      "attack_type": "HTTPFLOOD",
+      "burst_seconds": 1,
+      "attack_code": "HOLD"
+    },
+    "ping_flood": {
+      "target_host": "192.168.1.200",
+      "target_port": 0,
+      "attack_type": "PINGFLOOD",
+      "burst_seconds": 0,
+      "attack_code": "HOLD"
+    },
+    "test_config": {
+      "target_host": "127.0.0.1",
+      "target_port": 8080,
+      "attack_type": "HTTPFLOOD",
+      "burst_seconds": 2,
+      "attack_code": "LAUNCH"
+    }
+  },
+  "server_config": {
+    "host": "0.0.0.0",
+    "port": 5555,
+    "max_connections": 50,
+    "timeout": 30
+  },
+  "client_config": {
+    "server_host": "192.168.0.174",
+    "server_port": 5555,
+    "reconnect_delay": 15,
+    "heartbeat_interval": 30
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "bottos.log",
+    "max_size": "10MB",
+    "backup_count": 5
+  }
+}
